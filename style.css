@@ -11,7 +11,7 @@
    }
 
    .head {
-       background-image: url(/hero-gym.jpg);
+       background-image: url(./images/hero-gym.jpg);
        background-size: cover;
        background-position: center;
        height: 70vh;
