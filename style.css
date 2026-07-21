@@ -1,0 +1,219 @@
+   * {
+       margin: 0;
+       padding: 0;
+       box-sizing: border-box;
+   }
+
+   .container {
+       max-width: 1000px;
+       padding: 0 24px;
+       margin: 0 auto;
+   }
+
+   .head {
+       background-image: url(/hero-gym.jpg);
+       background-size: cover;
+       background-position: center;
+       height: 70vh;
+       background-color: rgba(0, 0, 0, 0.5);
+       background-blend-mode: overlay;
+       text-shadow: rgba(0, 0, 0, 0.5);
+       margin-bottom: 15px;
+
+
+
+
+   }
+
+   .logo {
+       color: #E63946;
+
+   }
+
+   .hero {
+       color: white;
+       display: flex;
+       justify-content: center;
+       text-align: center;
+       align-items: center;
+       display: block;
+       height: 20vh;
+       padding-top: 40px;
+
+   }
+
+   .button {
+       color: #E63946;
+   }
+
+   .nav-bar {
+       /* display: flex; */
+       /* justify-content: space-between; */
+       /* align-items: center; */
+       background-color: #1d3557;
+       text-decoration: none;
+
+   }
+
+   .list-items {
+       display: flex;
+       list-style: none;
+
+       align-items: center;
+       gap: 24px;
+       text-decoration: none;
+
+   }
+
+   .list-items a {
+       color: #E63946;
+       padding: 10px;
+       text-decoration: none;
+
+   }
+
+   .nav-content {
+       display: flex;
+       color: #E63946;
+       justify-content: space-between;
+       align-items: center;
+   }
+
+   .button {
+       color: white;
+       display: inline;
+       padding: 7px 20px;
+       background-color: #E63946;
+       text-decoration: none;
+       border-radius: 5px;
+       margin-top: 15px;
+
+   }
+
+   h2 {
+       color: #1d3557;
+       font-family: Georgia, serif;
+       font-weight: 700;
+       border-bottom: 2px solid #E63946;
+   }
+
+   .h {
+       color: white;
+       border-bottom: none;
+   }
+
+   h3 {
+       color: #E63946;
+   }
+
+   .h3 {
+       color: #1d3557;
+   }
+
+   body {
+       font-size: 16px;
+       line-height: 1.6;
+       justify-content: center;
+       background-color: #ffffff;
+   }
+
+   .card {
+       background-color: #f1faee;
+       padding: 20px;
+       border-radius: 8px;
+       margin-bottom: 15px;
+   }
+
+   section {
+       margin-bottom: 40px;
+
+   }
+
+   p {
+       margin-bottom: 15px;
+   }
+
+   .membership {
+       background-color: #f1faee;
+       border-left: 4px solid #E63946;
+       padding: 20px;
+       border-radius: 8px;
+   }
+
+   img {
+       height: 300px;
+       width: 400px;
+   }
+
+   .foot {
+       text-align: center;
+       background-color: #1d3557;
+       color: white;
+       height: 13vh;
+   }
+
+   .social {
+       color: #E63946;
+
+   }
+
+   /* About section css */
+
+   .about-hero {
+       background-color: blue;
+       display: flex;
+       flex-direction: column;
+       align-items: center;
+       justify-content: center;
+       color: white;
+       height: 20vh;
+       text-align: center;
+   }
+
+   .circle {
+       height: 150px;
+       width: 150px;
+       border-radius: 50%;
+   }
+   .u{
+    padding-left: 13px;
+   }
+
+   /* Contact css */
+
+   .name {
+       display: block;
+       border-radius: 5px;
+       border: 2px solid #dddddd;
+       width: 950px;
+       height: 40px;
+   }
+
+   .send {
+       display: inline;
+       padding: 7px 20px;
+       border-radius: 5px;
+       background-color: #E63946;
+       color: white;
+       text-decoration: none;
+       margin-top: 20px;
+       display: flex;
+       justify-self: flex-start;
+   }
+
+   .hhh {
+       color: #1d3557;
+   }
+
+   .about-header {
+       background-color: blue;
+   }
+
+   .textarea {
+       padding: 20px 10px;
+       display: block;
+       width: 1000px;
+       border-radius: 8px;
+       border: 2px solid #dddddd;
+       width: 950px;
+   }
